@@ -21,12 +21,20 @@
     <ClInclude Include="Service.h">
       <Filter>Файлы заголовков</Filter>
     </ClInclude>
+<<<<<<< HEAD
     <ClInclude Include="JsonService.h">
+=======
+    <ClInclude Include="XmlService.h">
+>>>>>>> feature-xml
       <Filter>Файлы заголовков</Filter>
     </ClInclude>
   </ItemGroup>
   <ItemGroup>
+<<<<<<< HEAD
     <ClCompile Include="JsonService.cpp">
+=======
+    <ClCompile Include="XmlService.cpp">
+>>>>>>> feature-xml
       <Filter>Исходные файлы</Filter>
     </ClCompile>
     <ClCompile Include="Source.cpp">
